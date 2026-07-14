@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Runtime state and secrets
+config.json
+state.json
+runs/
+*.local.json
+*.secret.json
+.env
+.env.*
+
+# Generated outputs
+out/
+dist/
+exports/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

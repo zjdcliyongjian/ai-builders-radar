@@ -1,0 +1,7 @@
+interface:
+  display_name: "AI Builders Radar"
+  short_description: "追踪真正做产品与研究的 AI 建造者，并生成飞书日报"
+  default_prompt: "Use $ai-builders-radar to create today's Chinese AI builders digest and deliver it to Feishu."
+
+policy:
+  allow_implicit_invocation: true
